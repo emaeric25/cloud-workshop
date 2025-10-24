@@ -1,0 +1,14 @@
+{
+    "name" : "Mario",
+    "address" :"Tortellini 21, Firenze",
+    "providedOrderTime" : "2025-12-01T19:30:00Z",
+    "pizzas" : [{
+      "name": "pizza1",
+      "quantity": "1"
+    },
+    {
+      "name": "pizza2",
+      "quantity": "-10"
+    }]
+ 
+}

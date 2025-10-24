@@ -1,0 +1,7 @@
+CREATE TABLE [pizzaorders] (
+    [id] INT IDENTITY(1,1) PRIMARY KEY,
+    [name] NVARCHAR(200) NOT NULL,
+    [address] NVARCHAR(500) NOT NULL,
+    [orderTime] DATETIME2 NOT NULL DEFAULT GETDATE(),
+    [pizzas] NVARCHAR(MAX) NOT NULL
+);
