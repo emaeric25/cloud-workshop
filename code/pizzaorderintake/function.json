@@ -15,6 +15,7 @@
       "direction": "out",
       "name": "res"
     },
+ 
     {
       "name": "pizzaOrdersOutput",
       "direction": "out",
@@ -22,14 +23,7 @@
       "methods": [],
       "commandText": "pizzaorders",
       "connectionStringSetting": "connectionStringSetting"
-    },
-    {
-      "name": "order",
-      "direction": "out",
-      "type": "blob",
-      "path": "orders/{rand-guid}.json",
-      "methods": [],
-      "connection": "pizzaordersstorage_STORAGE"
     }
   ]
 }
+ 

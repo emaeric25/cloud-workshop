@@ -1,0 +1,27 @@
+{
+  "bindings": [
+    {
+      "authLevel": "function",
+      "type": "httpTrigger",
+      "direction": "in",
+      "name": "req",
+      "methods": [
+        "get",
+        "post"
+      ]
+    },
+    {
+      "type": "http",
+      "direction": "out",
+      "name": "res"
+    },
+    {
+      "name": "pizzaOrder",
+      "direction": "out",
+      "type": "serviceBus",
+      "queueName": "pizzaliciousbus",
+      "methods": [],
+      "connection": "pizzaliciousBus_RootManageSharedAccessKey_SERVICEBUS"
+    }
+  ]
+}
