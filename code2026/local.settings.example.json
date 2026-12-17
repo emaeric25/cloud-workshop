@@ -1,0 +1,17 @@
+{
+  "IsEncrypted": false,
+  "Values": {
+    "AzureWebJobsStorage": "UseDevelopmentStorage=true",
+    "FUNCTIONS_WORKER_RUNTIME": "node",
+    "PARTICIPANT_ID": "demo",
+    "BYPASS_SERVICE_BUS": "false",
+    "ENABLE_BUSY_WAIT": "false",
+    "PROCESSING_DELAY_MS": "10000",
+    "PROCESSOR_URL": "http://localhost:7071/api/pizzaorderprocessorhttp",
+    "PROCESSOR_FUNCTION_KEY": "",
+    "ServiceBusConnection__fullyQualifiedNamespace": "<namespace>.servicebus.windows.net",
+    "SERVICE_BUS_QUEUE_NAME": "orders",
+    "SQL_SERVER": "<server>.database.windows.net",
+    "SQL_DATABASE": "pizzalicious-demo"
+  }
+}
